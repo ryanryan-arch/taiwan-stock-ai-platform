@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "updated_at": "2026-12-17 19:18:48",
-  "price_data_date": "2026-12-16",
-  "institution_data_date": "2026-12-17",
-  "ranking_data_date_min": "2026-12-16",
-  "ranking_data_date_max": "2026-12-16",
+  "updated_at": "2026-12-18 19:16:06",
+  "price_data_date": "2026-12-17",
+  "institution_data_date": "2026-12-18",
+  "ranking_data_date_min": "2026-12-17",
+  "ranking_data_date_max": "2026-12-17",
   "stock_count": 85,
   "industry_count": 17,
-  "duration_seconds": 213.13,
+  "duration_seconds": 155.03,
   "message": "Yahoo Finance、FinMind、AI排行榜與族群排行更新成功"
 }
